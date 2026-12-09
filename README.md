@@ -1,13 +1,23 @@
 Setup
 
 Dataset: about 1,175 rows taken from 100+ journal papers (BCZT_Master_Dataset_Dopant_Recalculated.xlsx).
+
 Plan: a 2×3 matrix of pipelines.
+
 Rows: pure composition (1-x) and composition + dopants (2-x).
-Columns: experimental (i), theoretical (ii) and combined (iii) descriptors.
+
+Columns: 
+experimental (i), theoretical (ii) and combined (iii) descriptors.
+
 Shared rules across pipelines:
+
 Outliers above d33 = 800 are removed.
+
 Train/test splits are grouped by journal (leakage-safe).
+
 Results are reported as full-dataset pooled out-of-fold scores.
+
+
 
 Completed pipelines
 
